@@ -4,6 +4,7 @@ import { Camera, AlertTriangle, LogOut, Globe } from 'lucide-react';
 import { useH3 } from '../context/H3Context';
 import { WalletLayout } from './WalletLayout';
 import { SmartImage } from './H3Logo';
+import { PWAInstallButton } from './PWAInstallButton';
 import { ASSETS, GCC_COUNTRIES } from '../data/h3Data';
 import { H3User } from '../types/h3';
 
@@ -220,6 +221,7 @@ export const SettingsView: React.FC = () => {
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
+              <PWAInstallButton variant="settings" />
               <button
                 type="button"
                 onClick={() => {

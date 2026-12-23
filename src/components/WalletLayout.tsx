@@ -14,6 +14,7 @@ import {
 import { useH3 } from '../context/H3Context';
 import { H3Mark, SmartImage } from './H3Logo';
 import { ActionModal, WalletActionMode } from './ActionModal';
+import { PWAInstallButton } from './PWAInstallButton';
 import { ASSETS } from '../data/h3Data';
 
 interface WalletLayoutProps {
@@ -151,7 +152,8 @@ export const WalletLayout: React.FC<WalletLayoutProps> = ({ title, children }) =
             </div>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex items-center gap-2.5 shrink-0">
+            <PWAInstallButton variant="compact" />
             <button
               type="button"
               onClick={() => setActionMode('send')}

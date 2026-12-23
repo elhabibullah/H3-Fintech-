@@ -12,6 +12,7 @@ import { AreaTrendChart } from './AreaTrendChart';
 import { useH3 } from '../context/H3Context';
 import { H3Mark, SmartImage } from './H3Logo';
 import { MetalCard3D, CARD_THEME_META } from './MetalCard3D';
+import { PWAInstallButton } from './PWAInstallButton';
 import {
   ASSETS,
   CURRENCY_RATES_FROM_SAR,
@@ -180,6 +181,8 @@ export const LandingPage: React.FC = () => {
                     <span>{lang === 'ar' ? 'ادخل إلى محفظة H3 التفاعلية' : 'Launch H3 Wallet'}</span>
                     <ArrowRight className={`h-4 w-4 ${lang === 'ar' ? 'rotate-180' : ''}`} />
                   </button>
+
+                  <PWAInstallButton variant="hero" />
 
                   <button
                     type="button"
@@ -724,6 +727,7 @@ export const LandingPage: React.FC = () => {
               >
                 Open Account
               </button>
+              <PWAInstallButton variant="inline" />
             </div>
           </div>
 

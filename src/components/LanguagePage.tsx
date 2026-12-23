@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useH3 } from '../context/H3Context';
 import { H3Mark } from './H3Logo';
+import { PWAInstallButton } from './PWAInstallButton';
 import { Language } from '../types/h3';
 
 export const LanguagePage: React.FC = () => {
@@ -25,7 +26,10 @@ export const LanguagePage: React.FC = () => {
           <ArrowLeft className="h-4 w-4" />
           <span>Intro</span>
         </button>
-        <span className="text-xs text-slate-500">H3 Private Banking</span>
+        <div className="flex items-center gap-3">
+          <span className="hidden text-xs text-slate-500 sm:inline">H3 Private Banking</span>
+          <PWAInstallButton variant="compact" />
+        </div>
       </header>
 
       <main className="mx-auto flex w-full max-w-[780px] flex-1 flex-col items-center justify-center py-12">

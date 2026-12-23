@@ -39,6 +39,18 @@
           document.documentElement.dir = urlLang === 'ar' ? 'rtl' : 'ltr';
         }
       } catch (_) {}
+      window.__h3DeferredInstallPrompt = null;
+      window.__h3AppInstalled = false;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__h3DeferredInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('h3-pwa-install-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__h3DeferredInstallPrompt = null;
+        window.__h3AppInstalled = true;
+        window.dispatchEvent(new CustomEvent('h3-pwa-installed'));
+      });
     })();
   </script>
 
