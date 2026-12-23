@@ -61,7 +61,7 @@ export const AuthPage: React.FC = () => {
         <div className="relative z-10 flex items-center justify-between">
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/intro')}
             aria-label="Return to H3 Intro"
             className="inline-flex items-center gap-2.5 font-display text-lg font-semibold text-white transition-opacity hover:opacity-85"
           >
@@ -294,7 +294,7 @@ export const ProfileSetupPage: React.FC = () => {
           </button>
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/intro')}
             aria-label="Return to H3 Intro"
             className="flex items-center gap-2 transition-opacity hover:opacity-85"
           >

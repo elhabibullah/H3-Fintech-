@@ -76,6 +76,24 @@ const safeStorage = {
   },
 };
 
+const getUrlLang = (): Language | null => {
+  try {
+    const searchParams = new URLSearchParams(window.location.search);
+    const fromSearch = searchParams.get('lang')?.toLowerCase();
+    if (fromSearch === 'ar' || fromSearch === 'en') return fromSearch;
+
+    const hashQueryIdx = window.location.hash.indexOf('?');
+    if (hashQueryIdx !== -1) {
+      const hashParams = new URLSearchParams(window.location.hash.slice(hashQueryIdx + 1));
+      const fromHash = hashParams.get('lang')?.toLowerCase();
+      if (fromHash === 'ar' || fromHash === 'en') return fromHash;
+    }
+  } catch {
+    // Ignore URL parsing errors in restricted environments
+  }
+  return null;
+};
+
 export const H3Provider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<H3User | null>(() => {
     try {
@@ -128,6 +146,11 @@ export const H3Provider: React.FC<{ children: React.ReactNode }> = ({ children }
   });
 
   const [lang, setLangState] = useState<Language>(() => {
+    const urlLang = getUrlLang();
+    if (urlLang) {
+      safeStorage.set(LANG_STORAGE_KEY, urlLang);
+      return urlLang;
+    }
     const saved = safeStorage.get(LANG_STORAGE_KEY);
     return saved === 'ar' ? 'ar' : 'en';
   });

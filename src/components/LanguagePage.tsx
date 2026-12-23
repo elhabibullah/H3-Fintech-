@@ -15,11 +15,11 @@ export const LanguagePage: React.FC = () => {
   };
 
   return (
-    <div className="relative flex min-h-screen flex-col justify-between bg-[#050608] px-6 py-8 text-[#F4F5F7]">
+    <div className="fixed inset-0 z-[100] flex min-h-screen flex-col justify-between overflow-y-auto bg-[#050608] px-6 py-8 text-[#F4F5F7]">
       <header className="mx-auto flex w-full max-w-[1100px] items-center justify-between">
         <button
           type="button"
-          onClick={() => navigate('/')}
+          onClick={() => navigate('/intro')}
           className="inline-flex items-center gap-2 text-xs font-medium text-slate-400 transition-colors hover:text-white"
         >
           <ArrowLeft className="h-4 w-4" />
@@ -32,7 +32,7 @@ export const LanguagePage: React.FC = () => {
         <div className="flex flex-col items-center text-center">
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/intro')}
             aria-label="Return to H3 Intro"
             className="rounded-full transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
           >

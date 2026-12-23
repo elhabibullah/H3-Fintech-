@@ -52,7 +52,7 @@ export const WalletLayout: React.FC<WalletLayoutProps> = ({ title, children }) =
         <div className="space-y-8">
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/intro')}
             aria-label="Return to H3 Intro"
             className="flex items-center gap-2.5 px-3 font-display text-lg font-semibold tracking-tight text-white transition-opacity hover:opacity-85"
           >
@@ -138,7 +138,7 @@ export const WalletLayout: React.FC<WalletLayoutProps> = ({ title, children }) =
           <div className="flex items-center gap-3 min-w-0">
             <button
               type="button"
-              onClick={() => navigate('/')}
+              onClick={() => navigate('/intro')}
               className="lg:hidden shrink-0"
               aria-label="Return to H3 Intro"
             >

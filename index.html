@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark" style="background-color:#07080A;">
+<html lang="en" class="dark" style="background-color:#000000;">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -31,24 +31,231 @@
         },
         true
       );
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        if (urlLang === 'ar' || urlLang === 'en') {
+          document.documentElement.lang = urlLang;
+          document.documentElement.dir = urlLang === 'ar' ? 'rtl' : 'ltr';
+        }
+      } catch (_) {}
     })();
   </script>
-  <title>H3 Fintech — Halal Digital Wallet & Neobank</title>
-  <meta name="description" content="H3 Fintech is a Sharia-compliant Halal digital wallet and neobank engineered for modern GCC wealth, metal cards, live FX, and automated Zakat." />
-  <meta property="og:title" content="H3 Fintech — Halal Digital Wallet & Neobank" />
-  <meta property="og:description" content="Sharia-compliant Halal digital wallet with signature metal cards, multi-currency GCC FX, Sukuk tracking, and automated Zakat." />
+
+  <title>H3 Fintech – Halal Digital Wallet &amp; GCC Neobank</title>
+  <meta
+    name="description"
+    content="Manage SAR liquidity, issue brushed-metal Visa and Mastercard cards, convert 6 GCC currencies at spot rate with zero Riba, and automate Zakat with H3 Fintech."
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Banu Hashim Enterprise" />
+  <link rel="canonical" href="https://h3-fintech.vercel.app/" />
+  <link rel="alternate" hreflang="en" href="https://h3-fintech.vercel.app/?lang=en" />
+  <link rel="alternate" hreflang="ar" href="https://h3-fintech.vercel.app/?lang=ar" />
+  <link rel="alternate" hreflang="x-default" href="https://h3-fintech.vercel.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="H3 Fintech" />
+  <meta property="og:title" content="H3 Fintech – Halal Digital Wallet &amp; GCC Neobank" />
+  <meta
+    property="og:description"
+    content="Manage SAR liquidity, issue brushed-metal Visa and Mastercard cards, convert 6 GCC currencies at spot rate with zero Riba, and automate Zakat with H3 Fintech."
+  />
+  <meta property="og:url" content="https://h3-fintech.vercel.app/" />
+  <meta property="og:image" content="https://h3-fintech.vercel.app/pwa-512x512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="H3 Fintech official metallic emblem" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_SA" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="H3 Fintech – Halal Digital Wallet &amp; GCC Neobank" />
+  <meta
+    name="twitter:description"
+    content="Sharia-compliant Halal digital wallet with signature metal cards, 6 GCC spot currencies, Sukuk portfolio tracking, and automated annual Zakat."
+  />
+  <meta name="twitter:image" content="https://h3-fintech.vercel.app/pwa-512x512.png" />
+
+  <meta name="theme-color" content="#006C35" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="H3 Fintech" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/pwa-512x512.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://h3-fintech.vercel.app/#organization",
+        "name": "H3 Financial Technologies",
+        "alternateName": "H3 Fintech",
+        "legalName": "Banu Hashim Enterprise",
+        "url": "https://h3-fintech.vercel.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://h3-fintech.vercel.app/pwa-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "areaServed": [
+          { "@type": "Country", "name": "Saudi Arabia" },
+          { "@type": "Country", "name": "United Arab Emirates" },
+          { "@type": "Country", "name": "Qatar" },
+          { "@type": "Country", "name": "Kuwait" },
+          { "@type": "Country", "name": "Bahrain" },
+          { "@type": "Country", "name": "Oman" }
+        ],
+        "description": "H3 Financial Technologies is a trademark of Banu Hashim Enterprise providing Sharia-compliant Halal digital banking, metal cards, GCC spot currency exchange, Sukuk tracking, and automated Zakat tools."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://h3-fintech.vercel.app/#website",
+        "url": "https://h3-fintech.vercel.app/",
+        "name": "H3 Fintech",
+        "inLanguage": ["en", "ar"],
+        "publisher": { "@id": "https://h3-fintech.vercel.app/#organization" }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://h3-fintech.vercel.app/#app",
+        "name": "H3 Fintech – Halal Digital Wallet",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires modern web browser",
+        "inLanguage": ["en", "ar"],
+        "description": "Borderless Halal banking engineered for modern GCC wealth: 0.00% Riba exposure, 5 customizable 18g stainless steel and digital Visa/Mastercard finishes, instant spot GCC FX (SAR, AED, QAR, KWD, BHD, OMR), Sukuk portfolio tracking, and automated 2.50% annual Zakat calculation.",
+        "provider": { "@id": "https://h3-fintech.vercel.app/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "SAR"
+        },
+        "featureList": [
+          "AAOIFI Sharia-compliant Wadiah accounts with 0.00% interest and Riba exposure",
+          "5 metal and digital card finishes: Champagne Gold, Matte Obsidian, Brushed Platinum, Sharia Emerald, and Pearl Ceramic",
+          "Instant spot GCC FX conversion across SAR, AED, QAR, KWD, BHD, and OMR under Taqabud rules",
+          "Asset-backed sovereign Sukuk portfolio and dividend tracking",
+          "Automated 2.50% annual Zakat Al-Mal calculation with Nisab threshold monitoring",
+          "Biometric passkey and SMS OTP security with Gregorian and Hijri ledger records"
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
     body { margin: 0; background-color: #000000; color: #F4F5F7; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; }
+    .h3-fallback-main { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; line-height: 1.6; color: #E2E8F0; }
+    .h3-fallback-main h1 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 2rem; color: #FFFFFF; margin: 12px 0; }
+    .h3-fallback-main h2 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.35rem; color: #FFFFFF; margin: 32px 0 10px; }
+    .h3-fallback-main h3 { font-size: 1.05rem; color: #F8FAFC; margin: 20px 0 6px; }
+    .h3-fallback-main p, .h3-fallback-main li { color: #CBD5E1; font-size: 0.95rem; }
+    .h3-fallback-main a { color: #34D399; text-decoration: none; }
+    .h3-fallback-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+    .h3-fallback-card { border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 16px; background: #0B0E13; }
   </style>
 </head>
 <body class="bg-black text-[#F4F5F7] antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
   <div id="root">
     <div id="h3-boot" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;background:#000000;color:#F4F5F7;text-align:center;">
-      <img src="/media/H3_logo.png" alt="H3" width="56" height="56" style="width:56px;height:56px;border-radius:9999px;object-fit:contain;" />
+      <img src="/media/H3_logo.png" alt="H3 Fintech" width="56" height="56" style="width:56px;height:56px;border-radius:9999px;object-fit:contain;" />
       <div id="h3-boot-status" style="font-size:12px;color:#9CA3AF;letter-spacing:0.14em;">H3 FINTECH</div>
+    </div>
+
+    <div class="h3-fallback-main">
+      <header>
+        <nav aria-label="Primary navigation">
+          <a href="/?lang=en">English</a> ·
+          <a href="/?lang=ar" dir="rtl" lang="ar">العربية</a>
+        </nav>
+        <p>AAOIFI Sharia Certified · Zero Interest · Instant GCC IBAN</p>
+        <h1>Borderless Halal banking, engineered for modern GCC wealth.</h1>
+        <p>
+          Manage SAR liquidity, issue brushed-metal Visa and Mastercard cards, settle spot GCC currencies without Riba, and calculate Zakat directly from one audited ledger.
+        </p>
+        <p dir="rtl" lang="ar">
+          مصرفية إسلامية بلا حدود، مصممة لثروات الخليج الحديثة. محفظة رقمية متوافقة مع الشريعة تجمع بين البطاقات المعدنية الفاخرة، والتحويل الفوري بست عملات خليجية، وتتبع عوائد الصكوك وحساب الزكاة الآلي.
+        </p>
+      </header>
+
+      <main>
+        <section aria-labelledby="h3-metrics">
+          <h2 id="h3-metrics">Key Guarantees</h2>
+          <div class="h3-fallback-grid">
+            <div class="h3-fallback-card">
+              <h3>0.00% Interest &amp; Riba Exposure</h3>
+              <p>Independently audited against AAOIFI Sharia standards.</p>
+            </div>
+            <div class="h3-fallback-card">
+              <h3>6 GCC Instant Spot Currencies</h3>
+              <p>SAR, AED, QAR, KWD, BHD, and OMR at interbank mid-rate.</p>
+            </div>
+            <div class="h3-fallback-card">
+              <h3>2.50% Automated Annual Zakat</h3>
+              <p>Live Nisab threshold tracking with direct Ehsan settlement.</p>
+            </div>
+            <div class="h3-fallback-card">
+              <h3>5 Finishes · 3D Digital &amp; Metal Cards</h3>
+              <p>Instant Visa &amp; Mastercard issuance with instant freeze.</p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="h3-cards">
+          <h2 id="h3-cards">01. Signature Metal &amp; Digital Cards</h2>
+          <p>
+            Customize your 18g stainless steel or digital card finish, select Visa or Mastercard (Debit or Murabaha Credit), and inspect its reverse magnetic stripe and CVV before issuing it inside your H3 wallet. Apple Pay and Mada ready.
+          </p>
+          <ul>
+            <li>Champagne Gold (Private Reserve)</li>
+            <li>Matte Obsidian (Everyday Metal)</li>
+            <li>Brushed Platinum (Silver Edition)</li>
+            <li>Sharia Emerald (Saudi Green Edition)</li>
+            <li>Pearl Ceramic (White Edition)</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="h3-wealth">
+          <h2 id="h3-wealth">02. Sharia Wealth, GCC Spot FX &amp; Sukuk Treasury</h2>
+          <p>
+            Every exchange follows immediate hand-to-hand Taqabud spot rules with transparent interbank pricing and zero hidden rollover interest across Riyadh, Dubai, Doha, Manama, Kuwait City, and Muscat.
+          </p>
+          <ul>
+            <li>Interactive GCC Spot Converter: SAR, USD, AED, EUR, GBP, QAR</li>
+            <li>Dedicated Sharia Supervisory Board &amp; ring-fenced Wadiah accounts</li>
+            <li>100% asset-backed sovereign Sukuk allocations &amp; dividend ledger</li>
+            <li>Gregorian and Hijri transaction ledger with instant biometric vault</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="h3-trust">
+          <h2 id="h3-trust">03. Regional GCC Clearing &amp; Member Testimonials</h2>
+          <blockquote>
+            <p>“Moving our family office operating cash to H3 cut cross-border Riyadh-to-Dubai settlement time from 2 business days to under 4 minutes, while generating automated annual Zakat schedules for our auditors.”</p>
+            <cite>Faisal Al-Qahtani · Managing Director, Al-Noor Family Ventures, Riyadh</cite>
+          </blockquote>
+          <blockquote>
+            <p>“Having five customizable metal cards with instant freeze controls and transparent Sukuk dividend tracking replaced three separate legacy banking apps.”</p>
+            <cite>Noura Al-Suwaidi · Principal Architect, Gulf Urban Studio, Abu Dhabi</cite>
+          </blockquote>
+        </section>
+      </main>
+
+      <footer>
+        <p>H3 Financial Technologies is a trademark of Banu Hashim Enterprise.</p>
+        <p dir="rtl" lang="ar">H3 Financial Technologies علامة تجارية مسجلة لمؤسسة بنو هاشم (Banu Hashim Enterprise).</p>
+        <p>© 2026 Banu Hashim Enterprise</p>
+      </footer>
     </div>
   </div>
   <script>

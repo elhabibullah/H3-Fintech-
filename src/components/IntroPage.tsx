@@ -21,7 +21,7 @@ export const IntroPage: React.FC = () => {
   };
 
   return (
-    <div className="relative flex h-[100dvh] w-full flex-col items-center justify-center overflow-hidden bg-black px-4 py-6 text-white select-none">
+    <div className="fixed inset-0 z-[100] flex h-[100dvh] w-full flex-col items-center justify-center overflow-hidden bg-black px-4 py-6 text-white select-none">
       <div className="relative z-10 flex w-full max-w-[820px] flex-col items-center justify-center">
         <header className="relative z-20 mb-5 w-full max-w-[460px] px-2 sm:mb-7 sm:max-w-[560px]">
           <div

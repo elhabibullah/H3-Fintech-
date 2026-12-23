@@ -90,7 +90,7 @@ export const LandingPage: React.FC = () => {
         <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between gap-8 px-6 lg:px-10">
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/intro')}
             aria-label="Return to H3 Intro"
             className="inline-flex items-center gap-2.5 font-display text-lg font-semibold tracking-tight text-white whitespace-nowrap shrink-0 transition-opacity hover:opacity-85"
           >
@@ -676,7 +676,7 @@ export const LandingPage: React.FC = () => {
             <div className="flex items-center gap-3">
               <button
                 type="button"
-                onClick={() => navigate('/')}
+                onClick={() => navigate('/intro')}
                 className="inline-flex items-center gap-2.5 transition-opacity hover:opacity-85"
               >
                 <H3Mark className="h-6 w-6" />
@@ -691,7 +691,7 @@ export const LandingPage: React.FC = () => {
             <div className="flex flex-wrap items-center gap-6">
               <button
                 type="button"
-                onClick={() => navigate('/')}
+                onClick={() => navigate('/intro')}
                 className="transition-colors hover:text-white"
               >
                 {lang === 'ar' ? 'المقدمة' : 'Intro'}

@@ -1,0 +1,29 @@
+{
+  "id": "com.H3.app",
+  "name": "H3 Fintech",
+  "short_name": "H3 Fintech",
+  "description": "Sharia-compliant Halal digital wallet and neobank engineered for modern GCC wealth, metal cards, live FX, and automated Zakat.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#006C35",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["finance", "business"],
+  "icons": [
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

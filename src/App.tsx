@@ -12,6 +12,39 @@ import { MarketView } from './components/MarketView';
 import { ZakatView } from './components/ZakatView';
 import { SettingsView } from './components/SettingsView';
 
+const hasExplicitUrlLang = (): boolean => {
+  try {
+    const searchLang = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
+    if (searchLang === 'en' || searchLang === 'ar') return true;
+    const hashQueryIdx = window.location.hash.indexOf('?');
+    if (hashQueryIdx !== -1) {
+      const hashLang = new URLSearchParams(window.location.hash.slice(hashQueryIdx + 1))
+        .get('lang')
+        ?.toLowerCase();
+      if (hashLang === 'en' || hashLang === 'ar') return true;
+    }
+  } catch {
+    // Ignore URL parsing issues
+  }
+  return false;
+};
+
+interface LandingWithOverlayProps {
+  overlay?: 'intro' | 'language';
+}
+
+const LandingWithOverlay: React.FC<LandingWithOverlayProps> = ({ overlay }) => {
+  if (!overlay) return <LandingPage />;
+
+  return (
+    <div className="relative h-[100dvh] w-full overflow-hidden">
+      <LandingPage />
+      {overlay === 'intro' && <IntroPage />}
+      {overlay === 'language' && <LanguagePage />}
+    </div>
+  );
+};
+
 class AppErrorBoundary extends React.Component<
   { children: React.ReactNode },
   { hasError: boolean; message: string }
@@ -46,14 +79,19 @@ class AppErrorBoundary extends React.Component<
 }
 
 export const App: React.FC = () => {
+  const skipOverlayOnRoot = hasExplicitUrlLang();
+
   return (
     <AppErrorBoundary>
       <H3Provider>
         <HashRouter>
           <Routes>
-            <Route path="/" element={<IntroPage />} />
-            <Route path="/intro" element={<IntroPage />} />
-            <Route path="/language" element={<LanguagePage />} />
+            <Route
+              path="/"
+              element={<LandingWithOverlay overlay={skipOverlayOnRoot ? undefined : 'intro'} />}
+            />
+            <Route path="/intro" element={<LandingWithOverlay overlay="intro" />} />
+            <Route path="/language" element={<LandingWithOverlay overlay="language" />} />
             <Route path="/home" element={<LandingPage />} />
             <Route path="/auth" element={<AuthPage />} />
             <Route path="/setup" element={<ProfileSetupPage />} />
@@ -63,7 +101,10 @@ export const App: React.FC = () => {
             <Route path="/market" element={<MarketView />} />
             <Route path="/zakat" element={<ZakatView />} />
             <Route path="/settings" element={<SettingsView />} />
-            <Route path="*" element={<IntroPage />} />
+            <Route
+              path="*"
+              element={<LandingWithOverlay overlay={skipOverlayOnRoot ? undefined : 'intro'} />}
+            />
           </Routes>
         </HashRouter>
       </H3Provider>
