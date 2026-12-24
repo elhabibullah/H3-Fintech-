@@ -1,5 +1,5 @@
 {
-  "appId": "com.H3.app",
+  "appId": "be.banuhashim.enterprise.h3",
   "appName": "H3 Fintech",
   "webDir": "dist",
   "bundledWebRuntime": false,
